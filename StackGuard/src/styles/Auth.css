@@ -1,0 +1,78 @@
+.auth-main-container{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 100%;
+  width: 100vw;
+  background: white;
+  padding: 20px;
+}
+
+.signup-image{
+  width: 50vw;
+  height: 90vh;
+  top: 44px;
+  left: 44px;
+  border-radius: 20px;
+  background: rgba(217, 217, 217, 1);
+
+}
+
+.auth-container {
+  height: 90vh;
+  display: flex;
+  flex-direction: row;  
+  width: 40vw;
+
+  
+}
+
+.auth-card {
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-header h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #1d1d1f;
+}
+
+.auth-subtitle {
+  color: #86868b;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.auth-form {
+  margin-bottom: 25px;
+}
+
+.auth-button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.auth-toggle {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+  color: #86868b;
+}
+
+.error-message {
+  background-color: #ff3b3010;
+  border: 1px solid #ff3b30;
+  color: #ff3b30;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+}
