@@ -2,7 +2,7 @@
 import React from 'react';
 import { useAuth } from '../../context/AuthContext';
 import { Card, Button } from '../common/Layout';
-import '../../styles/Dashboard.css';
+import '../../styles/Dashboard1.css';
 
 const DashboardPage = () => {
   const { signOut, configKey, currentUser } = useAuth();
